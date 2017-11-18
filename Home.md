@@ -1,1 +1,6 @@
-Welcome to the ttj-asset-android-client wiki!
+This is the ttj-asset-android-client project wiki.
+
+## Links
+
+- [[Debug]]
+
