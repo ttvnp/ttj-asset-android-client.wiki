@@ -4,5 +4,6 @@ This is the ttj-asset-android-client project wiki.
 
 - [[Build]]
 - [[Debug]]
+- [[Coding Tips]]
 
 
