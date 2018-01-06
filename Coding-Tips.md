@@ -1,4 +1,6 @@
-## Cause only on release build for codes creating an instance of `OnClickListener` in the event handler of `OnClickListener` duplicatively.
+## Release build errors
+
+### Cause only on release build for codes creating an instance of `OnClickListener` in the event handler of `OnClickListener` duplicatively.
 
 I fixed the problem in the following pull request.
 
