@@ -39,7 +39,7 @@ $ adb -s P3P7N17622001685 shell
 #### project specific
 
 ```
-$ run-as com.ttvnp.ttj_asset_android_client
+$ run-as com.ttvnp.ttj_asset_android_client.simple.testnet
 $ ls -l
 total 64
 drwxrwx--x 2 u0_a128 u0_a128 4096 2017-11-18 07:03 cache
