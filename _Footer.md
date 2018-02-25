@@ -11,5 +11,4 @@
 | | α / β / productdion | [ttj-point-business-shop-android-client](https://github.com/ttvnp/ttj-point-business-shop-android-client) | [wiki](https://github.com/ttvnp/ttj-point-business-shop-android-client/wiki) | SEN POINT android app for shop staffs |
 | | Demo | [ttj-point-business-demo-server](https://github.com/ttvnp/ttj-point-business-demo-server) | [wiki](https://github.com/ttvnp/ttj-point-business-demo-server/wiki) | Demo web app |
 | | Demo | [ttj-point-business-demo-user-android-client](https://github.com/ttvnp/ttj-point-business-demo-user-android-client) | [wiki](https://github.com/ttvnp/ttj-point-business-demo-user-android-client/wiki) | Demo android app for end users |
-| | Demo | [ttj-point-business-demo-shop-android-client](https://github.com/ttvnp/ttj-point-business-demo-shop-android-client) | [wiki](https://github.com/ttvnp/ttj-point-business-demo-shop-android-client/wiki) | Demo android app for shop staffs |
 | | Demo | [ttj-point-business-demo-shop-web-client](https://github.com/ttvnp/ttj-point-business-demo-shop-web-client) | [wiki](https://github.com/ttvnp/ttj-point-business-demo-shop-web-client/wiki) | Demo web client app for shop staffs |
