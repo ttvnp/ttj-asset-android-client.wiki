@@ -4,7 +4,7 @@
 | | | [ttj-asset-android-client](https://github.com/ttvnp/ttj-asset-android-client) | [wiki](https://github.com/ttvnp/ttj-asset-android-client/wiki) | Android app |
 | | | [ttj-asset-desktop-client](https://github.com/ttvnp/ttj-asset-desktop-client) | [wiki](https://github.com/ttvnp/ttj-asset-desktop-client/wiki) | Electron app |
 | | | [ttj-asset-ios-client](https://github.com/ttvnp/ttj-asset-ios-client) | [wiki](https://github.com/ttvnp/ttj-asset-ios-client/wiki) | iOS app |
-| Point Business |  | [ttj-point-business-general](https://github.com/ttvnp/ttj-point-business-general) | [wiki](https://github.com/ttvnp/ttj-point-business-general/wiki) | See [draft](https://invis.io/ZBF61XFX2) |
+| Point Business |  | [ttj-point-business-general](https://github.com/ttvnp/ttj-point-business-general) | [wiki](https://github.com/ttvnp/ttj-point-business-general/wiki) | |
 | | | [ttj-point-business-teaser-web](https://github.com/ttvnp/ttj-point-business-teaser-web) | [wiki](https://github.com/ttvnp/ttj-point-business-teaser-web/wiki) | LP for point business |
 | | α / β / productdion | [ttj-point-business-server](https://github.com/ttvnp/ttj-point-business-server) | [wiki](https://github.com/ttvnp/ttj-point-business-server/wiki) | SEN POINT web app |
 | | α / β / productdion | [ttj-point-business-user-android-client](https://github.com/ttvnp/ttj-point-business-user-android-client) | [wiki](https://github.com/ttvnp/ttj-point-business-user-android-client/wiki) | SEN POINT android app for end users |
