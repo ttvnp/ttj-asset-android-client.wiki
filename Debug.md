@@ -48,5 +48,22 @@ drwxrwx--x 3 u0_a128 u0_a128 4096 2017-11-13 21:44 files
 drwxrwx--x 2 u0_a128 u0_a128 4096 2017-11-16 10:39 shared_prefs
 ```
 
+##### connect to sqlite database
+
+```
+$ cd databases/
+$ sqlite3 com.ttvnp.ttj_asset_android_client.simple.testnet.orma.db
+sqlite> select name from sqlite_master where type = 'table';
+android_metadata
+orma_schema_diff_migration_2
+sqlite_sequence
+OtherUserEntity
+UserEntity
+UserTransactionEntity
+DeviceEntity
+AppEntity
+BalanceEntity
+orma_migration_steps
+```
 
 
